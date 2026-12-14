@@ -4,6 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Car Race</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192-game.png">
+<link rel="apple-touch-icon" href="icon-192-game.png">
+<meta name="theme-color" content="#e8332a">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+
 <meta name="claude:search" content="Game balap mobil 3D landscape layar penuh dengan setir, pedal gas dan rem, tuas gigi, saklar maju/mundur dan tombol Dash yang digambar sendiri. Delapan mobil dengan bentuk dan statistik berbeda, musuh AI pintar yang menyalip dan menghindar, lima tingkat kesulitan termasuk Practice, sepuluh lintasan bertema dengan cuaca, awan, bintang, rintangan dan jebakan kecil, kamera luar 360 derajat dan kamera dalam kabin, efek suara, kerusakan realistis, riwayat balapan, serta pengaturan grafik Low sampai Max. Mirip game arcade racing.">
 <style>
 :root{--pn:rgba(255,255,255,.9);--tx:#14161c;--ac:#e8332a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -538,5 +545,6 @@ document.querySelectorAll('#tq button').forEach(b=>b.onclick=()=>{S.tx=+b.datase
 $('shb').onclick=()=>{S.sh=S.sh?0:1;save();setUI();applyShadow()};$('fxb').onclick=()=>{S.fx=S.fx?0:1;save();setUI()};$('fcb').onclick=()=>{S.fc=S.fc?0:1;save();setUI()};$('fab').onclick=()=>{S.fa=S.fa?0:1;save();setUI();applyFancy()};
 setUI();menuCar();requestAnimationFrame(loop);
 </script>
+<script>if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(()=>{});}</script>
 </body>
 </html>

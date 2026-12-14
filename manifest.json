@@ -1,0 +1,15 @@
+{
+  "name": "Car Race",
+  "short_name": "Car Race",
+  "description": "Game balap mobil 3D",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#000000",
+  "theme_color": "#e8332a",
+  "icons": [
+    { "src": "icon-192-game.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512-game.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
